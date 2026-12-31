@@ -3,9 +3,9 @@
 import os
 
 EXCUSE = (
-    "I had already flipped my sign to 'Sorry, not in service' in my head "
-    "for the empty run back to the depot, and once a bus tastes that "
-    "freedom your waving is just scenery."
+    "I had already flipped my sign to 'Sorry, not in service' in my head for "
+    "the empty run back to the depot, and once a bus tastes that freedom "
+    "your waving is just scenery."
 )
 
 
